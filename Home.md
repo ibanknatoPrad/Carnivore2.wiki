@@ -1,5 +1,7 @@
 [Welcome to the Carnivore2 wiki!](https://github.com/ibanknatoPrad/Carnivore2/wiki/Home/)
 
+lokalt: 2 ​ 3 D:\KIM\I_VICE_13\files files\MSIExtractor_v4.01
+
 
 --------------------------------------------------------------------------------
 Carnivore2 MultiFunctional Cartridge
